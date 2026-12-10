@@ -1,7 +1,8 @@
-BlueFind 1.0.4.
+BlueFind 1.0.5.
 
-- Better scanning. Clearer scan status, automatic recovery when a scan stalls, and a scan that stops on its own after a while.
-- Signal confidence and an approximate distance shown while you search, with steadier calibration.
-- Saved devices are kept apart more reliably, even when two share a name. No new permissions.
+- Background watch now stays off until you switch it on. It no longer starts by itself after BlueFind updates or the phone restarts.
+- If you switch it on, it stays on after an update or a restart, exactly as you left it.
+- A new picture guide explains what background watch and tag alerts do, what the notification means, and how to turn them on or off. Find it in Settings, or tap the banner on the Alerts tab.
+- Switching on tag alerts now switches on background watch too, as they need it.
 
-Installs over the earlier version and keeps everything.
+Installs over the earlier version and keeps everything. No new permissions.
