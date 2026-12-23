@@ -21,7 +21,7 @@ BlueFind lists every Bluetooth device around you with its maker and distance, th
 
 ### Your devices
 
-- **Know what is around you:** Low-energy and older Bluetooth together, with the maker for each from the full Bluetooth and IEEE registers, built into the app. Devices that change their address every few minutes are kept as one.
+- **Know what is around you:** Low-energy and older Bluetooth together, with the maker for each from the full Bluetooth and IEEE registers, built into the app. When a device changes its address, BlueFind joins the old and new ones together, and asks you if it isn't sure.
 - **Names, tags and notes:** Name a device, give it a colour and tags, and add a note. Favourite it with a swipe, or hide the neighbour's speaker.
 - **Search and filters:** Search names, makers, tags and notes. Filter by type, distance, maker, tags, new devices and signal strength, and save the filters you use.
 
@@ -42,7 +42,7 @@ BlueFind lists every Bluetooth device around you with its maker and distance, th
 ## Download the BlueFind APK
 
 - **Official download:** [torusapps.com/bluefind](https://torusapps.com/bluefind/), where you confirm you have read the note above before the APK downloads.
-- **Needs:** Android 8 or later. **Works on:** phones, tablets, foldables.
+- **Needs:** Android 8 or later, with precise location allowed and switched on to scan. **Works on:** phones, tablets, foldables.
 - **Updates:** the free [Torus Apps](https://torusapps.com/torusapps/) app installs every Torus app and keeps them up to date.
 
 ## Privacy
